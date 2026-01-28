@@ -1,0 +1,10 @@
+one = 12.12,24
+two = 03.03,29
+three = 10.05,19
+four = 07.10,27
+five = 01.02,26
+print (one)
+print (two)
+print (three)
+print (four)
+print (five)
